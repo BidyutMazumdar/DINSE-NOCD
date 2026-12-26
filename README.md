@@ -2,53 +2,62 @@
 # DINSE-NOCD™ — Distributed Intelligent National Security Engine
 
 <h1 align="center">DINSE-NOCD™</h1>
-
 <h3 align="center">Distributed Intelligent National Security Engine</h3>
-
 <p align="center">
   <strong>National Operational Cyber Defence</strong><br>
-  <strong>Proprietary Commercial Software Intellectual Property Portfolio</strong>
+  <strong>Consolidated Proprietary Commercial Software Intellectual Property Portfolio</strong>
 </p>
 
 <p align="center">
+  <a href="https://zenodo.org/records/24710848">
+    <img src="https://img.shields.io/badge/Zenodo-Published-blue?style=for-the-badge&logo=zenodo" alt="Zenodo Published">
+  </a>
   <a href="https://doi.org/10.5281/zenodo.24710848">
-    <img src="https://img.shields.io/badge/Zenodo-24710848-1682C4?style=for-the-badge&logo=zenodo&logoColor=white" alt="Zenodo DOI">
+    <img src="https://img.shields.io/badge/Version%20DOI-24710848-blue?style=for-the-badge" alt="Version DOI">
   </a>
   <a href="https://doi.org/10.5281/zenodo.18147240">
-    <img src="https://img.shields.io/badge/All--Versions-DOI-005A9C?style=for-the-badge" alt="All Versions DOI">
+    <img src="https://img.shields.io/badge/Concept%20DOI-18147240-purple?style=for-the-badge" alt="All Versions DOI">
   </a>
   <a href="https://orcid.org/0009-0007-5615-3558">
-    <img src="https://img.shields.io/badge/ORCID-0009--0007--5615--3558-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID">
+    <img src="https://img.shields.io/badge/ORCID-0009--0007--5615--3558-green?style=for-the-badge&logo=orcid" alt="ORCID">
   </a>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Classification-PROPRIETARY%20COMMERCIAL%20IP-red?style=flat-square" alt="Proprietary Commercial IP">
-  <img src="https://img.shields.io/badge/Resource%20Type-SOFTWARE-blue?style=flat-square" alt="Software">
-  <img src="https://img.shields.io/badge/Implementation-Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/Execution-OFFLINE-263238?style=flat-square" alt="Offline">
-  <img src="https://img.shields.io/badge/Integrity-SHA--256-00897B?style=flat-square" alt="SHA-256">
-  <img src="https://img.shields.io/badge/File%20Access-RESTRICTED-orange?style=flat-square" alt="Restricted Access">
-  <img src="https://img.shields.io/badge/License-ALL%20RIGHTS%20RESERVED-darkred?style=flat-square" alt="All Rights Reserved">
+  <img src="https://img.shields.io/badge/IP%20Classification-Proprietary%20Commercial%20IP-red?style=flat-square">
+  <img src="https://img.shields.io/badge/Resource%20Type-Software-blue?style=flat-square">
+  <img src="https://img.shields.io/badge/Language-Python-yellow?style=flat-square&logo=python">
+  <img src="https://img.shields.io/badge/Execution-Offline-informational?style=flat-square">
+  <img src="https://img.shields.io/badge/Integrity-SHA--256-success?style=flat-square">
+  <img src="https://img.shields.io/badge/File%20Access-Restricted-orange?style=flat-square">
+  <img src="https://img.shields.io/badge/Copyright-All%20Rights%20Reserved-critical?style=flat-square">
+</p>
+
+<p align="center">
+  <strong>Copyright © 2026 Bidyut Mazumdar. All Rights Reserved, subject to applicable law and third-party rights.</strong>
 </p>
 
 ---
 
-# 1. PORTFOLIO IDENTITY
+# 1. OFFICIAL TECHNOLOGY IDENTITY
 
-**DINSE-NOCD™ (Distributed Intelligent National Security Engine — National Operational Cyber Defence)** is a consolidated proprietary commercial software intellectual property portfolio comprising three independently identifiable and separately packaged defensive software components.
+**DINSE-NOCD™ (Distributed Intelligent National Security Engine — National Operational Cyber Defence)** is a consolidated proprietary commercial software intellectual property portfolio comprising three independently identifiable, separately packaged defensive software components.
 
 The portfolio is organized around three complementary technical domains:
 
-1. **Core Validation & Digital Fingerprinting**
-2. **Infrastructure Integration & Governance Validation**
-3. **Resilience Engineering & Evidence Processing**
+1. **DINSE-NOCD™ V2.0.1 — Core Validation & Digital Fingerprinting**
+2. **DINSE-NOCD™ V2.1.1 — Infrastructure Integration & Governance Validation**
+3. **DINSE-NOCD™ V2.2.1 — Resilience Engineering & Evidence Processing**
 
-DINSE-NOCD™ establishes a coordinated software architecture for structured asset validation, declared infrastructure configuration assessment, policy evaluation, dependency analysis, resilience-oriented calculations and deterministic digital fingerprinting.
+DINSE-NOCD™ establishes a coordinated software architecture for structured asset validation, declared infrastructure configuration assessment, policy evaluation, dependency analysis, resilience-oriented computational analysis and deterministic digital fingerprinting.
 
-The portfolio combines independently identifiable software implementations with their respective technical specifications, supporting materials, release provenance, integrity records and commercial intellectual property documentation.
+The consolidated portfolio preserves the independent identity, functional scope, implementation materials, technical documentation, release provenance and intellectual property boundaries of its constituent components.
 
-**Its principal purpose is to establish a technically documented, commercially licensable software IP portfolio rather than an academic research publication or theoretical research framework.**
+**PRIMARY CLASSIFICATION: PROPRIETARY COMMERCIAL SOFTWARE INTELLECTUAL PROPERTY.**
+
+This repository and its associated commercial software portfolio are presented as identifiable, technically documented and commercially licensable software assets.
+
+They are not being presented as an academic research paper, theoretical research framework, research proposal or non-commercial research initiative.
 
 # 2. OFFICIAL PUBLICATION AND IDENTIFICATION
 
@@ -60,42 +69,46 @@ The portfolio combines independently identifiable software implementations with 
 | Portfolio Classification | Proprietary Commercial Software IP |
 | Portfolio Structure | Three Independent Software Components |
 | Consolidated Release | V2.0.1 + V2.1.1 + V2.2.1 |
+| Component Count | 3 |
 | Implementation Language | Python |
 | Operational Model | Offline Software Implementation |
 | Integrity Identification | SHA-256 |
 | Rights Holder | Bidyut Mazumdar |
 | Copyright Year | 2026 |
 | ORCID | [0009-0007-5615-3558](https://orcid.org/0009-0007-5615-3558) |
-| Resource Type | Software |
 | Publication Platform | [Zenodo](https://zenodo.org/) |
+| Resource Type | Software |
 | Publication Date | 1 December 2026 |
 | File Access | Restricted |
 | Version DOI | [10.5281/zenodo.24710848](https://doi.org/10.5281/zenodo.24710848) |
-| All-Versions DOI | [10.5281/zenodo.18147240](https://doi.org/10.5281/zenodo.18147240) |
+| All-Versions Concept DOI | [10.5281/zenodo.18147240](https://doi.org/10.5281/zenodo.18147240) |
 | Historical V1.0.0 DOI | [10.5281/zenodo.18147241](https://doi.org/10.5281/zenodo.18147241) |
-| Zenodo Record | [View Official Publication](https://zenodo.org/records/24710848) |
+| Official Zenodo Record | [View Published Record](https://zenodo.org/records/24710848) |
+| GitHub Repository | [BidyutMazumdar/DINSE-NOCD](https://github.com/BidyutMazumdar/DINSE-NOCD) |
 
-**Official Publication:**  
+**Official Publication:**
+
 [DINSE-NOCD™ — Consolidated Proprietary Commercial Software IP Portfolio](https://zenodo.org/records/24710848)
 
-**Rights Holder:** Bidyut Mazumdar  
+**Rights Holder:** Bidyut Mazumdar
+
 **ORCID:** [https://orcid.org/0009-0007-5615-3558](https://orcid.org/0009-0007-5615-3558)
 
 # 3. COMMERCIAL SOFTWARE IP ARCHITECTURE
 
-The portfolio consists of three separately identifiable software components.
+The consolidated portfolio consists of three independently identifiable software components operating within a coordinated technical architecture.
 
-Each component has its own functional identity, implementation scope, technical specifications and associated release-level provenance.
+Each component maintains its own functional identity, implementation scope, technical specifications and associated release-level provenance.
 
-## 3.1 DINSE-NOCD™ V2.0.1 — Core Validation & Digital Fingerprinting
+## 3.1 DINSE-NOCD™ V2.0.1 — CORE VALIDATION & DIGITAL FINGERPRINTING
 
 **Technology Classification:** Core Software Validation and Inventory Integrity.
 
-**Functional Purpose**
+### Functional Purpose
 
 Provides an offline Python implementation for structured asset and inventory validation, bounded dependency analysis, asset-risk heuristics and deterministic digital fingerprint generation.
 
-**Principal Implemented Capabilities**
+### Principal Implemented Capabilities
 
 - Structured asset and inventory validation.
 - Input integrity and schema-oriented validation.
@@ -105,23 +118,23 @@ Provides an offline Python implementation for structured asset and inventory val
 - Structured validation outputs.
 - Reproducible identification of declared inventory data.
 
-**Technical Role**
+### Technical Role
 
 Establishes a software-level validation and identification layer for declared asset information.
 
-The fingerprinting mechanism supports repeatable identification of the processed inventory representation.
+Its fingerprinting mechanism supports repeatable identification of the inventory representation processed by the implementation.
 
-A digital fingerprint does not independently establish the truth, completeness, ownership or physical existence of the underlying assets.
+A digital fingerprint identifies the processed data representation. It does not independently establish the truth, completeness, ownership or physical existence of the underlying assets.
 
-## 3.2 DINSE-NOCD™ V2.1.1 — Infrastructure Integration & Governance Validation
+## 3.2 DINSE-NOCD™ V2.1.1 — INFRASTRUCTURE INTEGRATION & GOVERNANCE VALIDATION
 
 **Technology Classification:** Infrastructure Configuration and Policy Governance Software.
 
-**Functional Purpose**
+### Functional Purpose
 
 Provides an offline configuration-validation implementation for declared infrastructure zones, asset classifications and explicitly defined zone-flow policies.
 
-**Principal Implemented Capabilities**
+### Principal Implemented Capabilities
 
 - Infrastructure-zone configuration validation.
 - Asset classification and structural consistency checks.
@@ -131,7 +144,7 @@ Provides an offline configuration-validation implementation for declared infrast
 - Deterministic policy fingerprint generation.
 - Structured configuration and governance-validation outputs.
 
-**Technical Role**
+### Technical Role
 
 Evaluates declared infrastructure configurations and defined policy relationships against the rules implemented in the software.
 
@@ -139,15 +152,15 @@ The default-deny mechanism represents software-level policy evaluation.
 
 It does not independently enforce firewall rules, control network traffic or automatically isolate infrastructure.
 
-## 3.3 DINSE-NOCD™ V2.2.1 — Resilience Engineering & Evidence Processing
+## 3.3 DINSE-NOCD™ V2.2.1 — RESILIENCE ENGINEERING & EVIDENCE PROCESSING
 
 **Technology Classification:** Infrastructure Resilience and Recovery Engineering Software.
 
-**Functional Purpose**
+### Functional Purpose
 
 Provides an offline software implementation for evaluating declared asset and dependency information through heuristic calculations, recovery prioritization and dependency-graph analysis.
 
-**Principal Implemented Capabilities**
+### Principal Implemented Capabilities
 
 - Heuristic asset-risk calculations.
 - Recovery-gap calculations.
@@ -158,19 +171,17 @@ Provides an offline software implementation for evaluating declared asset and de
 - Evidence fingerprinting.
 - Deterministic SHA-256 identification of generated evidence.
 
-**Technical Role**
+### Technical Role
 
 Provides structured computational support for evaluating declared infrastructure dependencies, identifying recovery priorities and generating traceable technical outputs.
 
 Calculated indicators and priorities remain bounded by supplied inputs, implemented mathematical rules and configured parameters.
 
-They do not guarantee actual recovery performance or operational resilience.
+They do not guarantee actual recovery performance, service continuity or operational resilience.
 
-# 4. CONSOLIDATED SOFTWARE PORTFOLIO
+# 4. CONSOLIDATED COMMERCIAL SOFTWARE PORTFOLIO
 
-The consolidated DINSE-NOCD™ package combines three independently identifiable corrected component releases.
-
-**Portfolio Release Composition:**
+The consolidated DINSE-NOCD™ publication combines three independently identifiable corrected component releases.
 
 | Component | Release | Functional Domain |
 |---|---|---|
@@ -178,9 +189,11 @@ The consolidated DINSE-NOCD™ package combines three independently identifiable
 | DINSE-NOCD™ | V2.1.1 | Infrastructure Integration & Governance Validation |
 | DINSE-NOCD™ | V2.2.1 | Resilience Engineering & Evidence Processing |
 
-**Consolidated Release:** V2.0.1 + V2.1.1 + V2.2.1
+**Consolidated Portfolio Release: V2.0.1 + V2.1.1 + V2.2.1**
 
-The consolidated package identifies the following material categories:
+### Consolidated Package Material Categories
+
+The published archive identifies the following material categories:
 
 - Three component-level corrected software release ZIP archives.
 - Python implementation source code.
@@ -196,11 +209,11 @@ The consolidated package identifies the following material categories:
 - Package-level verification evidence.
 - Supporting technical and release documentation.
 
-The component-level software packages retain their individual release identities and technical boundaries.
+The individual component packages retain their respective release identities and technical boundaries.
 
-## 4.1 Historical V2.0.0 Valid-Assets Preservation Supplement
+## 4.1 HISTORICAL V2.0.0 VALID-ASSETS PRESERVATION SUPPLEMENT
 
-The consolidated archive additionally identifies a separate V2.0.0 Valid-Assets Preservation Supplement.
+The consolidated archive additionally identifies a separate **V2.0.0 Valid-Assets Preservation Supplement**.
 
 This supplement preserves selected non-defective historical materials and their associated provenance.
 
@@ -214,13 +227,13 @@ This supplement preserves selected non-defective historical materials and their 
 
 Its inclusion supports historical traceability and archival continuity.
 
-# 5. TECHNICAL IMPLEMENTATION
+# 5. TECHNICAL IMPLEMENTATION AND OPERATIONAL SCOPE
 
 DINSE-NOCD™ is implemented as an offline Python-based software portfolio.
 
 Its constituent components process explicitly declared local input data and perform their respective implemented operations.
 
-**Core Computational Domains**
+### Core Computational Domains
 
 - Structured data validation.
 - Asset and inventory integrity.
@@ -235,7 +248,7 @@ Its constituent components process explicitly declared local input data and perf
 - Evidence identification and processing.
 - Structured technical output generation.
 
-The software's actual operational scope is limited to the functionality implemented and documented in the supplied component packages.
+The operational scope is limited to the functionality actually implemented and documented in the supplied software packages.
 
 # 6. EXPLICIT TECHNICAL LIMITATIONS
 
@@ -256,15 +269,15 @@ The software's actual operational scope is limited to the functionality implemen
 - Managed cybersecurity operations.
 - External regulatory or security certification.
 
-**IMPORTANT**
+**IMPORTANT TECHNICAL BOUNDARY**
 
 The technology designation, architecture and potential commercial applications must not be interpreted as evidence of capabilities that are not implemented in the supplied software.
 
-# 7. SOFTWARE INTEGRITY, VERIFICATION & PROVENANCE
+# 7. SOFTWARE INTEGRITY, VERIFICATION AND PROVENANCE
 
 The consolidated portfolio includes integrity, verification and provenance materials intended to support identification and traceability of its constituent software assets.
 
-**Documented Evidence Categories**
+### Documented Evidence Categories
 
 - SHA-256 file-integrity manifests.
 - Component-level release archives.
@@ -276,17 +289,17 @@ The consolidated portfolio includes integrity, verification and provenance mater
 - Release documentation.
 - Supporting verification records.
 
-## 7.1 Integrity Verification
+## 7.1 Cryptographic File Integrity
 
 SHA-256 digests provide a cryptographic mechanism for comparing file content against recorded integrity references.
 
-When the calculated digest matches the recorded digest, this supports the conclusion that the compared file content is consistent with the referenced content.
+When a calculated digest matches its recorded reference, this supports the conclusion that the compared file content is consistent with the referenced content.
 
-## 7.2 Automated Testing
+## 7.2 Automated Software Testing
 
-Automated tests provide evidence that specific implemented behaviors produced expected outcomes under the applicable test conditions.
+Automated tests provide evidence that particular implemented behaviors produced expected outcomes under the applicable test conditions.
 
-Test evidence must be interpreted within the scope of the executed test cases and their actual coverage.
+Test results must be interpreted within the scope of the executed test cases and their actual coverage.
 
 ## 7.3 Verification Boundaries
 
@@ -302,9 +315,161 @@ Test evidence must be interpreted within the scope of the executed test cases an
 - Freedom-to-operate clearance.
 - Guaranteed absence of software defects or vulnerabilities.
 
-The supplied evidence should be interpreted according to the checks actually performed and documented.
+The supplied verification evidence must be interpreted according to the checks actually performed and documented.
 
-# 8. COMMERCIAL INTELLECTUAL PROPERTY RIGHTS
+# 8. INDEPENDENT EXTERNAL SCHOLARLY CITATION & BIBLIOGRAPHIC RECOGNITION
+
+**DINSE-NOCD™ has an independently identifiable external scholarly bibliographic reference in a published review article in _Trends in Renewable Energy (TRE)_.**
+
+The external article was independently authored by Chidinma Queen Adieze, Chisom Elizabeth Alozie and Fabian Emesiani.
+
+The article's published References section identifies the earlier DINSE-NOCD™ sovereign cyber-resilience framework publication as Reference **[68]**.
+
+Importantly, the same reference is also included in the article's Table 3, which classifies the 72-study evidence corpus by study design.
+
+## 8.1 EXTERNAL SCHOLARLY ARTICLE
+
+**Full Article Title**
+
+From Laboratory Accuracy to National Assurance: A Systematic Evidence Map of Artificial Intelligence for Power-Grid Cyber Defense and Its Implications for National Security, Economic Stability and Energy Independence.
+
+**Authors**
+
+- Chidinma Queen Adieze.
+- Chisom Elizabeth Alozie.
+- Fabian Emesiani.
+
+**Journal:** Trends in Renewable Energy (TRE).
+
+**Article Classification:** Peer-Reviewed Review Article, as identified in the publisher-hosted PDF.
+
+**Publication Date:** 24 November 2026, as stated in the published PDF.
+
+**Volume:** 13.
+
+**Pages:** 15–40.
+
+**Article DOI:**
+
+[10.17737/tre.2027.13.1.00208](https://doi.org/10.17737/tre.2027.13.1.00208)
+
+**Official Publisher Record:**
+
+[Read the Published TRE Article](https://futureenergysp.com/index.php/tre/article/view/208)
+
+**Published Full-Text PDF:**
+
+[Access the Publisher-Hosted PDF](https://futureenergysp.com/index.php/tre/article/download/208/pdf)
+
+## 8.2 DINSE-NOCD™ — EXTERNAL REFERENCE [68]
+
+**Cited Technology:** DINSE-NOCD — Distributed Intelligent National Security Engine: National Operational Cyber Defence.
+
+**Original Author:** Bidyut Mazumdar.
+
+**Original Publication Year:** 2025, as identified in the citing article.
+
+**Original Publication Classification:** Preprint.
+
+**Original Publication Title:**
+
+DINSE-NOCD: Sovereign cyber-resilience framework, Distributed Intelligent National Security Engine, National Operational Cyber Defence.
+
+**Published Reference:**
+
+Mazumdar, B. (2025). DINSE-NOCD: Sovereign cyber-resilience framework, Distributed Intelligent National Security Engine, National Operational Cyber Defence [Preprint]. Zenodo.
+
+**Original Publication DOI:**
+
+[10.5281/zenodo.18147240](https://doi.org/10.5281/zenodo.18147240)
+
+**External Bibliographic Reference:** [68].
+
+The publisher-hosted TRE article explicitly identifies this DINSE-NOCD publication as Reference [68] in its References section.
+
+## 8.3 TABLE 3 — EVIDENCE-MAP CLASSIFICATION
+
+The TRE article's Table 3 is titled:
+
+**Distribution of the 72 Studies by Design, with All Included Studies Cited.**
+
+Within this table, DINSE-NOCD's Reference [68] appears under:
+
+**Conceptual Framework or Architecture.**
+
+The article reports the following overall distribution:
+
+| Study Design | Number | Percentage |
+|---|---:|---:|
+| Empirical studies | 28 | 38.9% |
+| Review or synthesis | 22 | 30.6% |
+| Conceptual frameworks or architectures | 12 | 16.7% |
+| Policy, strategic or qualitative analyses | 10 | 13.9% |
+| **Total** | **72** | **100%** |
+
+**DINSE-NOCD-specific bibliographic finding:**
+
+- External reference number: [68].
+- Included in the article's References section.
+- Included in Table 3's conceptual framework or architecture category.
+- Identified by its original Zenodo publication DOI.
+- Attributed to Bidyut Mazumdar.
+
+The classification refers to the citing article's literature-mapping methodology. It does not constitute an independent experimental evaluation of DINSE-NOCD.
+
+**Direct Evidence Locations:**
+
+- [TRE Publisher Article](https://futureenergysp.com/index.php/tre/article/view/208)
+- [TRE Full-Text PDF — Table 3, Article Page 23](https://futureenergysp.com/index.php/tre/article/download/208/pdf#page=24)
+- [TRE Full-Text PDF — Reference [68], Article Page 38](https://futureenergysp.com/index.php/tre/article/download/208/pdf#page=39)
+
+## 8.4 SCHOLARLY CITATION AND COMMERCIAL SOFTWARE VERSION SEPARATION
+
+The original DINSE-NOCD™ framework publication and the subsequent consolidated commercial software portfolio represent distinct publication identities.
+
+| Publication Identity | DOI | Classification |
+|---|---|---|
+| Original DINSE-NOCD™ publication | [10.5281/zenodo.18147240](https://doi.org/10.5281/zenodo.18147240) | Earlier framework preprint / all-versions identifier |
+| Historical V1.0.0 record | [10.5281/zenodo.18147241](https://doi.org/10.5281/zenodo.18147241) | Historical publication |
+| Consolidated V2.0.1 + V2.1.1 + V2.2.1 | [10.5281/zenodo.24710848](https://doi.org/10.5281/zenodo.24710848) | Commercial software publication |
+
+**ATTRIBUTION RULES**
+
+1. The TRE article cites the earlier DINSE-NOCD™ publication identified by DOI 10.5281/zenodo.18147240.
+2. The consolidated commercial software portfolio is separately identified by DOI 10.5281/zenodo.24710848.
+3. The external citation must remain attributed to the earlier publication.
+4. The subsequent commercial software release must not be retrospectively substituted for the original cited publication.
+5. The external citation does not establish independent validation of the later software versions.
+6. Each publication retains its own version history, DOI identity and applicable licensing conditions.
+
+This separation preserves bibliographic accuracy, publication provenance and commercial intellectual property boundaries.
+
+## 8.5 SCHOLARLY RECOGNITION — EVIDENTIARY INTERPRETATION
+
+The published record supports the following statements:
+
+- An independently authored review article identifies DINSE-NOCD™ in its References section.
+- The original DINSE-NOCD™ publication is individually identifiable as Reference [68].
+- Reference [68] is included in the article's 72-study evidence map.
+- Table 3 places Reference [68] in the conceptual framework or architecture category.
+- The cited work has a persistent DOI-based publication identity.
+- The subsequent commercial software publication has a separate DOI.
+
+**THE FOLLOWING MUST NOT BE INFERRED FROM THIS CITATION:**
+
+- Independent technical certification of DINSE-NOCD™.
+- Independent cybersecurity audit.
+- Penetration-testing validation.
+- Experimental validation of the commercial software releases.
+- Government or military endorsement.
+- Government procurement or institutional adoption.
+- Operational deployment in critical national infrastructure.
+- Independently measured real-world cybersecurity effectiveness.
+- Regulatory approval or production-readiness certification.
+
+The bibliographic inclusion is evidence of external scholarly citation and literature-map representation, not independent product certification.
+
+# 9. COMMERCIAL INTELLECTUAL PROPERTY RIGHTS
 
 **COPYRIGHT © 2026 BIDYUT MAZUMDAR. ALL RIGHTS RESERVED, SUBJECT TO APPLICABLE LAW AND THIRD-PARTY RIGHTS.**
 
@@ -316,13 +481,13 @@ The supplied evidence should be interpreted according to the checks actually per
 
 DINSE-NOCD™ is designated as a proprietary commercial software intellectual property portfolio.
 
-Original contributions are reserved to the extent that the rights holder lawfully owns or controls the relevant rights.
+The original contributions identified by the rights holder are reserved to the extent that the rights holder lawfully owns or controls the relevant rights.
 
 The portfolio supports two principal commercial licensing structures.
 
-## 8.1 Component-Specific Commercial Licensing
+## 9.1 COMPONENT-SPECIFIC COMMERCIAL LICENSING
 
-Each independently identifiable component may be considered as a separate commercial licensing asset.
+Each independently identifiable component may be considered as a separate commercial licensing asset:
 
 1. **V2.0.1** — Core Validation & Digital Fingerprinting.
 2. **V2.1.1** — Infrastructure Integration & Governance Validation.
@@ -330,7 +495,7 @@ Each independently identifiable component may be considered as a separate commer
 
 A component-specific agreement may define:
 
-- Licensed software component and release.
+- The licensed software component and release.
 - Authorized commercial use.
 - Permitted deployment environments.
 - Authorized users and organizational scope.
@@ -339,7 +504,7 @@ A component-specific agreement may define:
 - Applicable licensing fees and royalties.
 - Reporting, audit and compliance requirements.
 
-## 8.2 Consolidated Portfolio Licensing
+## 9.2 CONSOLIDATED PORTFOLIO COMMERCIAL LICENSING
 
 The three components may alternatively be licensed together under a consolidated portfolio agreement.
 
@@ -347,9 +512,9 @@ Such an agreement may establish a unified licensing scope covering specifically 
 
 Consolidated portfolio licensing does not automatically grant rights over third-party materials or historical works governed by separate licenses.
 
-## 8.3 Commercial Licensing Requirements
+## 9.3 COMMERCIAL LICENSING REQUIREMENTS
 
-Commercial agreements should expressly define:
+Commercial licensing agreements should expressly define:
 
 - Licensed intellectual property identification.
 - Software version and component coverage.
@@ -370,11 +535,11 @@ Commercial agreements should expressly define:
 
 Commercial exploitation of original proprietary contributions requires a separate written agreement executed by the relevant rights holder and licensee, subject to applicable law and third-party rights.
 
-# 9. THIRD-PARTY RIGHTS & HISTORICAL LICENSING SEPARATION
+# 10. THIRD-PARTY RIGHTS AND HISTORICAL LICENSING SEPARATION
 
 The proprietary intellectual property position applies to original contributions only to the extent of rights lawfully held or controlled by the rights holder.
 
-Third-party software, libraries, dependencies, documentation, source materials and incorporated materials remain subject to their respective copyright notices and license conditions.
+Third-party software, libraries, dependencies, documentation, source materials and incorporated materials remain subject to their respective copyright notices, license conditions and applicable terms.
 
 **The proprietary rights statement does not:**
 
@@ -384,31 +549,35 @@ Third-party software, libraries, dependencies, documentation, source materials a
 - Change the original licensing conditions of historical publications.
 - Grant rights that the rights holder does not lawfully possess.
 
-## 9.1 Historical V1.0.0 Publication
+## 10.1 HISTORICAL V1.0.0 PUBLICATION
 
 **Historical Publication:** DINSE-NOCD™ V1.0.0.
 
-**Historical DOI:** [10.5281/zenodo.18147241](https://doi.org/10.5281/zenodo.18147241)
+**Historical DOI:**
+
+[10.5281/zenodo.18147241](https://doi.org/10.5281/zenodo.18147241)
 
 **Publication Date:** 4 January 2026.
 
 **Historical License:** Creative Commons Attribution 4.0 International (CC BY 4.0), as identified for the historical V1 PDF.
 
-**Official License:** [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/)
+**Official License:**
+
+[Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/)
 
 The historical publication and the present consolidated proprietary software portfolio represent separate publication and rights contexts.
 
-The historical CC BY 4.0 designation continues to govern the materials to which it validly applies.
+The historical CC BY 4.0 designation continues to govern materials to which it validly applies.
 
 The historical open license must not be interpreted as automatically applying to newly authored proprietary software contributions.
 
-Equally, the present proprietary rights statement does not revoke, narrow or override permissions already granted under the applicable historical open license.
+Equally, the present proprietary rights statement does not revoke, narrow or override permissions already granted under an applicable historical open license.
 
 **Historical publication materials, newly authored proprietary contributions and third-party materials must therefore be treated as distinct rights categories.**
 
-# 10. COMMERCIAL APPLICATION & LICENSING OPPORTUNITIES
+# 11. COMMERCIAL APPLICATION AND LICENSING OPPORTUNITIES
 
-DINSE-NOCD™ is structured as a commercial software IP offering for prospective institutional, enterprise and organizational licensees whose requirements fall within the documented technical scope.
+DINSE-NOCD™ is structured as a commercial software IP offering for prospective institutional, enterprise and organizational licensees whose requirements fall within the documented functional scope.
 
 Potential commercial licensing discussions may concern:
 
@@ -426,13 +595,13 @@ Potential commercial licensing discussions may concern:
 - Consolidated portfolio licensing.
 - OEM or embedded licensing, where expressly negotiated.
 
-These areas identify potential commercial applications and licensing opportunities.
+These areas describe potential commercial applications and licensing opportunities.
 
 They do not represent existing customer deployments, executed contracts, commercial revenue, independently validated operational effectiveness or regulatory approval.
 
 Any proposed deployment must be evaluated against the licensee's technical environment, security requirements, integration constraints, operational risks and applicable legal obligations.
 
-# 11. DEPLOYMENT & INFRASTRUCTURE RESPONSIBILITY
+# 12. DEPLOYMENT AND INFRASTRUCTURE RESPONSIBILITY
 
 The deposited portfolio is a software intellectual property package.
 
@@ -448,7 +617,7 @@ Any external hosting, cloud resources, network infrastructure, hardware, operati
 
 A commercial software license does not independently transfer responsibility for operating or securing the licensee's infrastructure.
 
-# 12. RELEASE MANAGEMENT & VERSION IDENTIFICATION
+# 13. RELEASE MANAGEMENT AND VERSION IDENTIFICATION
 
 **PORTFOLIO:** DINSE-NOCD™
 
@@ -456,9 +625,7 @@ A commercial software license does not independently transfer responsibility for
 
 **COMPONENT COUNT:** Three.
 
-**COMPONENT RELEASE IDENTIFICATION**
-
-| Component | Release | Classification |
+| Component | Release | Functional Classification |
 |---|---|---|
 | DINSE-NOCD™ | V2.0.1 | Core Validation & Digital Fingerprinting |
 | DINSE-NOCD™ | V2.1.1 | Infrastructure Integration & Governance Validation |
@@ -474,61 +641,76 @@ A commercial software license does not independently transfer responsibility for
 
 **ORCID:** [0009-0007-5615-3558](https://orcid.org/0009-0007-5615-3558).
 
-# 13. OFFICIAL PUBLICATION & ARCHIVE ACCESS
+# 14. OFFICIAL ZENODO PUBLICATION AND ARCHIVE ACCESS
 
-The consolidated software portfolio is deposited on Zenodo as a restricted-access software publication.
+The consolidated DINSE-NOCD™ portfolio is deposited on Zenodo as a restricted-access software publication.
 
-**Official Zenodo Record**
+## Official Publication Record
 
 [DINSE-NOCD™ — Consolidated Proprietary Commercial Software IP Portfolio](https://zenodo.org/records/24710848)
 
-**Version DOI**
+**Version DOI:**
 
-[https://doi.org/10.5281/zenodo.24710848](https://doi.org/10.5281/zenodo.24710848)
+[10.5281/zenodo.24710848](https://doi.org/10.5281/zenodo.24710848)
 
-**All-Versions Concept DOI**
+**All-Versions Concept DOI:**
 
-[https://doi.org/10.5281/zenodo.18147240](https://doi.org/10.5281/zenodo.18147240)
+[10.5281/zenodo.18147240](https://doi.org/10.5281/zenodo.18147240)
 
-**Archive Identification**
+## Archive Identification
+
+**Filename:**
 
 `DINSE_NOCD_COMMERCIAL_IP_PORTFOLIO_V2.0.1_V2.1.1_V2.2.1_ZENODO_METADATA_ENHANCED.zip`
 
 **Archive Size:** 243.2 kB.
 
-**Recorded MD5:** `2ba7423986cb37eca88066e54adfb31d`
+**Recorded MD5:**
+
+`2ba7423986cb37eca88066e54adfb31d`
 
 **Archive Access:** Restricted.
 
-**Publication Preview:** [Open Zenodo Record](https://zenodo.org/records/24710848)
+**Publication Preview:**
 
-**Archive Download:** [Access the deposited ZIP archive](https://zenodo.org/records/24710848/files/DINSE_NOCD_COMMERCIAL_IP_PORTFOLIO_V2.0.1_V2.1.1_V2.2.1_ZENODO_METADATA_ENHANCED.zip?download=1)
+[Open Official Zenodo Record](https://zenodo.org/records/24710848)
+
+**ZIP Download / Access:**
+
+[Access the Deposited Commercial IP Portfolio ZIP](https://zenodo.org/records/24710848/files/DINSE_NOCD_COMMERCIAL_IP_PORTFOLIO_V2.0.1_V2.1.1_V2.2.1_ZENODO_METADATA_ENHANCED.zip?download=1)
 
 Access to the deposited archive remains subject to Zenodo's restricted-file access arrangements.
 
-The record's public discoverability does not imply that its restricted software files are publicly downloadable.
+The public availability of the publication record does not imply that its restricted software files are publicly downloadable.
 
-# 14. OFFICIAL IDENTIFIERS & RELATED RESOURCES
+# 15. OFFICIAL IDENTIFIERS AND RELATED RESOURCES
 
-| Resource | Official Link |
+| Resource | Official Destination |
 |---|---|
-| GitHub Repository | [DINSE-NOCD™](https://github.com/BidyutMazumdar/DINSE-NOCD) |
-| Zenodo Publication | [Official Record](https://zenodo.org/records/24710848) |
+| GitHub Repository | [DINSE-NOCD™ Source Repository](https://github.com/BidyutMazumdar/DINSE-NOCD) |
+| Zenodo Publication | [Official Published Record](https://zenodo.org/records/24710848) |
 | Version DOI | [10.5281/zenodo.24710848](https://doi.org/10.5281/zenodo.24710848) |
-| All-Versions DOI | [10.5281/zenodo.18147240](https://doi.org/10.5281/zenodo.18147240) |
+| All-Versions Concept DOI | [10.5281/zenodo.18147240](https://doi.org/10.5281/zenodo.18147240) |
 | Historical V1.0.0 | [10.5281/zenodo.18147241](https://doi.org/10.5281/zenodo.18147241) |
 | Rights Holder ORCID | [Bidyut Mazumdar](https://orcid.org/0009-0007-5615-3558) |
+| TRE External Citation | [TRE Article DOI](https://doi.org/10.17737/tre.2027.13.1.00208) |
+| TRE Publisher Record | [Official Article](https://futureenergysp.com/index.php/tre/article/view/208) |
+| TRE Full-Text PDF | [Published Article PDF](https://futureenergysp.com/index.php/tre/article/download/208/pdf) |
+| TRE Table 3 Evidence | [Article Page 23](https://futureenergysp.com/index.php/tre/article/download/208/pdf#page=24) |
+| TRE Reference [68] | [Article Page 38](https://futureenergysp.com/index.php/tre/article/download/208/pdf#page=39) |
 | Historical License | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 
-# 15. PUBLICATION AND COMMERCIAL RIGHTS DISTINCTION
+# 16. PUBLICATION, DOI AND COMMERCIAL RIGHTS DISTINCTION
 
 The Zenodo publication provides persistent bibliographic identification and publication-level documentation of the DINSE-NOCD™ consolidated software portfolio.
 
-**Publication, DOI registration, file access and commercial licensing are distinct matters.**
+**PUBLICATION, DOI REGISTRATION, FILE ACCESS, SCHOLARLY CITATION AND COMMERCIAL LICENSING ARE DISTINCT MATTERS.**
 
 A DOI identifies a publication record and its associated version.
 
-It does not independently establish:
+An external scholarly citation establishes bibliographic attribution within the citing publication.
+
+Neither independently establishes:
 
 - An executed commercial contract.
 - Exclusive intellectual property ownership.
@@ -536,16 +718,18 @@ It does not independently establish:
 - Permission to use restricted proprietary materials.
 - Freedom-to-operate status.
 - Independent technical or security certification.
+- Government or institutional endorsement.
+- Commercial adoption or revenue.
 
-No general permission to reproduce, modify, distribute, commercially exploit, sublicense or create derivative works from original proprietary contributions is granted solely through publication.
+No general permission to reproduce, modify, distribute, commercially exploit, sublicense or create derivative works from original proprietary contributions is granted solely through publication or citation.
 
 Commercial permissions must be established through a separate written agreement, subject to applicable law, legitimate ownership and third-party rights.
 
-# 16. INTELLECTUAL PROPERTY NOTICE
+# 17. INTELLECTUAL PROPERTY NOTICE
 
 **DINSE-NOCD™ — DISTRIBUTED INTELLIGENT NATIONAL SECURITY ENGINE**
 
-**COPYRIGHT © 2026 BIDYUT MAZUMDAR. ALL RIGHTS RESERVED.**
+**COPYRIGHT © 2026 BIDYUT MAZUMDAR. ALL RIGHTS RESERVED, SUBJECT TO APPLICABLE LAW AND THIRD-PARTY RIGHTS.**
 
 All rights, title and interest in the original software code, architecture, technical specifications, documentation, implementation materials and other original contributions are reserved by Bidyut Mazumdar to the extent lawfully owned or controlled.
 
@@ -566,7 +750,14 @@ This notice does not claim ownership of third-party intellectual property.
 <p align="center">
   <strong>DINSE-NOCD™</strong><br>
   Distributed Intelligent National Security Engine<br>
-  <strong>Proprietary Commercial Software Intellectual Property Portfolio</strong>
+  <strong>Consolidated Proprietary Commercial Software Intellectual Property Portfolio</strong>
+</p>
+
+<p align="center">
+  <a href="https://github.com/BidyutMazumdar/DINSE-NOCD">GitHub Repository</a> ·
+  <a href="https://zenodo.org/records/24710848">Zenodo Publication</a> ·
+  <a href="https://doi.org/10.5281/zenodo.24710848">Version DOI</a> ·
+  <a href="https://orcid.org/0009-0007-5615-3558">ORCID</a>
 </p>
 
 <p align="center">
@@ -574,11 +765,5 @@ This notice does not claim ownership of third-party intellectual property.
 </p>
 
 <p align="center">
-  <a href="https://github.com/BidyutMazumdar/DINSE-NOCD">GitHub Repository</a>
-  ·
-  <a href="https://zenodo.org/records/24710848">Zenodo Publication</a>
-  ·
-  <a href="https://orcid.org/0009-0007-5615-3558">ORCID</a>
+  <strong>END OF DINSE-NOCD™ CONSOLIDATED PROPRIETARY COMMERCIAL SOFTWARE INTELLECTUAL PROPERTY PORTFOLIO README</strong>
 </p>
-
-**END OF DINSE-NOCD™ CONSOLIDATED PROPRIETARY COMMERCIAL SOFTWARE INTELLECTUAL PROPERTY PORTFOLIO README**
