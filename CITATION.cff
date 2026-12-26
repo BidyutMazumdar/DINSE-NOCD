@@ -1,0 +1,221 @@
+
+cff-version: 1.2.0
+
+message: >-
+  If you use, evaluate, reference, or otherwise build upon the
+  DINSE-NOCD software portfolio, please cite the consolidated
+  software release using the citation metadata and version-specific
+  DOI provided below. Citation acknowledges the software's
+  bibliographic identity and provenance. Citation does not grant
+  permission to access, reproduce, modify, distribute, sublicense,
+  or commercially exploit restricted or proprietary materials.
+
+title: >-
+  DINSE-NOCD™ — Distributed Intelligent National Security Engine:
+  National Operational Cyber Defence | Consolidated Proprietary
+  Commercial Software IP Portfolio, Core Validation,
+  Infrastructure Governance & Resilience Engineering
+
+abstract: >-
+  DINSE-NOCD™ is a consolidated proprietary commercial software
+  intellectual property portfolio comprising three independently
+  identifiable, separately packaged, offline Python-based
+  defensive software components: DINSE-NOCD V2.0.1 (Core
+  Validation and Digital Fingerprinting), DINSE-NOCD V2.1.1
+  (Infrastructure Integration and Governance Validation), and
+  DINSE-NOCD V2.2.1 (Resilience Engineering and Evidence Processing).
+
+  The portfolio provides documented implementations for structured
+  asset and inventory validation, bounded dependency analysis,
+  heuristic asset-risk calculations, deterministic SHA-256
+  fingerprinting, infrastructure-zone configuration validation,
+  explicit zone-flow policy evaluation, recovery-gap calculations,
+  weighted resilience indicators, recovery prioritization,
+  declared dependency-graph outage analysis, and evidence
+  identification.
+
+  Each component retains its own release identity, implementation
+  scope, technical documentation, and provenance. The consolidated
+  release also includes a separate V2.0.0 Valid-Assets Preservation
+  Supplement for historical archival continuity. This supplement
+  is not a corrected software release and does not supersede any
+  of the three identified component releases.
+
+  The software operates on explicitly supplied local input data.
+  Its outputs are bounded by the implemented algorithms, declared
+  inputs, configured parameters, and documented execution behavior.
+
+  The portfolio does not claim live network monitoring, packet
+  inspection, firewall enforcement, automatic network isolation,
+  OT, ICS or SCADA integration, autonomous threat detection,
+  AI-based threat prediction, managed cybersecurity operations,
+  or guaranteed cyber-defence, infrastructure availability,
+  or recovery outcomes.
+
+  Verification materials, SHA-256 manifests and automated tests
+  support the specific integrity and software behaviors examined.
+  They do not constitute independent security certification,
+  penetration-testing certification, formal verification,
+  production-readiness certification, or legal ownership
+  adjudication.
+
+  The portfolio is designated as proprietary commercial software
+  intellectual property. Commercial use of original proprietary
+  contributions requires a separate written agreement, subject
+  to applicable law and third-party rights. Historical materials
+  and third-party components remain subject to their respective
+  applicable licenses and rights conditions.
+
+authors:
+  - family-names: Mazumdar
+    given-names: Bidyut
+    orcid: "https://orcid.org/0009-0007-5615-3558"
+    affiliation: "FAIR+D Canon™"
+
+version: "2.0.1+2.1.1+2.2.1"
+
+date-released: "2026-12-01"
+
+type: software
+
+identifiers:
+  - description: >-
+      Version-specific DOI identifying the consolidated
+      DINSE-NOCD commercial software portfolio release.
+    type: doi
+    value: "10.5281/zenodo.24710848"
+
+  - description: >-
+      All-versions concept DOI identifying the DINSE-NOCD
+      software portfolio and resolving to its latest version.
+    type: doi
+    value: "10.5281/zenodo.18147240"
+
+keywords:
+  - "DINSE-NOCD"
+  - "National Operational Cyber Defence"
+  - "Commercial Software Intellectual Property"
+  - "Proprietary Software"
+  - "Defensive Software"
+  - "Cybersecurity Engineering"
+  - "Core Validation"
+  - "Digital Fingerprinting"
+  - "SHA-256"
+  - "Asset Inventory Validation"
+  - "Dependency Analysis"
+  - "Infrastructure Governance"
+  - "Configuration Validation"
+  - "Policy Evaluation"
+  - "Infrastructure Resilience"
+  - "Recovery Engineering"
+  - "Recovery Prioritization"
+  - "Evidence Processing"
+  - "Python"
+  - "Software Integrity"
+  - "Software Provenance"
+  - "Commercial Licensing"
+  - "Intellectual Property Management"
+
+license: >-
+  DINSE-NOCD Proprietary Commercial Software Intellectual
+  Property License — All Rights Reserved
+
+url: "https://zenodo.org/records/24710848"
+
+references:
+  - type: software
+    authors:
+      - family-names: Mazumdar
+        given-names: Bidyut
+        orcid: "https://orcid.org/0009-0007-5615-3558"
+    title: >-
+      DINSE-NOCD™ — Historical Software Portfolio,
+      Version 1.0.0
+    version: "1.0.0"
+    date-released: "2026-01-04"
+    identifiers:
+      - description: >-
+          Historical version-specific Zenodo DOI.
+          This reference identifies the historical
+          publication and its separate rights context.
+        type: doi
+        value: "10.5281/zenodo.18147241"
+
+    notes: >-
+      The historical V1.0.0 publication is a separate
+      provenance reference. Its identified historical
+      publication materials carry a Creative Commons
+      Attribution 4.0 International (CC BY 4.0)
+      designation where that license validly applies.
+      This historical license is not automatically
+      extended to newly authored proprietary software
+      contributions in the consolidated portfolio.
+      The applicable historical license is preserved
+      and is not revoked or overridden by this release.
+
+  - type: software
+    authors:
+      - family-names: Mazumdar
+        given-names: Bidyut
+        orcid: "https://orcid.org/0009-0007-5615-3558"
+    title: >-
+      DINSE-NOCD™ V2.0.1 — Core Validation
+      and Digital Fingerprinting
+    version: "2.0.1"
+    notes: >-
+      Independently identifiable component within
+      the consolidated portfolio. Its technical scope
+      includes structured asset and inventory validation,
+      bounded dependency analysis, heuristic risk
+      calculations, and deterministic SHA-256
+      inventory fingerprinting.
+
+  - type: software
+    authors:
+      - family-names: Mazumdar
+        given-names: Bidyut
+        orcid: "https://orcid.org/0009-0007-5615-3558"
+    title: >-
+      DINSE-NOCD™ V2.1.1 — Infrastructure Integration
+      and Governance Validation
+    version: "2.1.1"
+    notes: >-
+      Independently identifiable component within
+      the consolidated portfolio. Its technical scope
+      includes infrastructure-zone configuration
+      validation, asset classification, explicit
+      zone-flow policy evaluation, default-deny
+      advisory evaluation, and policy fingerprinting.
+
+  - type: software
+    authors:
+      - family-names: Mazumdar
+        given-names: Bidyut
+        orcid: "https://orcid.org/0009-0007-5615-3558"
+    title: >-
+      DINSE-NOCD™ V2.2.1 — Resilience Engineering
+      and Evidence Processing
+    version: "2.2.1"
+    notes: >-
+      Independently identifiable component within
+      the consolidated portfolio. Its technical scope
+      includes recovery-gap calculations, weighted
+      resilience indicators, recovery prioritization,
+      declared dependency-graph outage analysis,
+      and evidence fingerprinting.
+
+  - type: software
+    authors:
+      - family-names: Mazumdar
+        given-names: Bidyut
+        orcid: "https://orcid.org/0009-0007-5615-3558"
+    title: >-
+      DINSE-NOCD™ V2.0.0 — Valid-Assets
+      Preservation Supplement
+    version: "2.0.0"
+    notes: >-
+      Historical preservation supplement included
+      for archival continuity. This is not a corrected
+      release and must not be cited as a replacement
+      for V2.0.1, V2.1.1, or V2.2.1.
+
